@@ -1,0 +1,123 @@
+{
+	"expo": {
+		"name": "Micro Courage",
+		"slug": "microcourage",
+		"scheme": "microcourage",
+		"version": "1.0.0",
+		"orientation": "default",
+		"icon": "./assets/logo.png",
+		"userInterfaceStyle": "light",
+		"newArchEnabled": true,
+		"splash": {
+			"image": "./assets/logo.png",
+			"resizeMode": "contain",
+			"backgroundColor": "#ffffff"
+		},
+		"ios": {
+			"supportsTablet": false,
+			"googleServicesFile": "./app/GoogleService-Info.plist",
+			"infoPlist": {
+				"LSApplicationQueriesSchemes": ["about"],
+				"NSLocationWhenInUseUsageDescription": "We use your location to personalize recommendations and improve your app experience.",
+				"NSLocationAlwaysAndWhenInUseUsageDescription": "We use your location in the background to provide links and relevant offers.",
+				"NSPhotoLibraryUsageDescription": "This app requires access to your photo library to upload and display images.",
+				"NSPhotoLibraryAddUsageDescription": "This app requires permission to save images to your photo library.",
+				"NSCameraUsageDescription": "This app requires access to the camera to be used inside WebView.",
+				"NSMicrophoneUsageDescription": "This app requires access to the microphone for audio/video usage inside WebView.",
+				"SKAdNetworkItems": [
+					{
+						"SKAdNetworkIdentifier": "v9wttpbfk9.skadnetwork"
+					},
+					{
+						"SKAdNetworkIdentifier": "n38lu8286q.skadnetwork"
+					},
+					{
+						"SKAdNetworkIdentifier": "cstr6suwn9.skadnetwork"
+					},
+					{
+						"SKAdNetworkIdentifier": "eqhxz8m8av.skadnetwork"
+					}
+				]
+			},
+			"bundleIdentifier": "com.micrasocouragge",
+			"associatedDomains": ["microcourage.onelink.me"]
+		},
+		"android": {
+			"workflow": "managed",
+			"adaptiveIcon": {
+				"foregroundImage": "./assets/logo.png",
+				"backgroundColor": "#ffffff"
+			},
+			"package": "com.micrasocouragge",
+			"permissions": [
+				"com.google.android.gms.permission.AD_ID",
+				"android.permission.CAMERA",
+				"android.permission.INTERNET",
+				"android.permission.RECORD_AUDIO",
+				"ACCESS_FINE_LOCATION",
+				"android.permission.ACCESS_COARSE_LOCATION",
+				"android.permission.ACCESS_FINE_LOCATION"
+			],
+			"googleServicesFile": "./app/google-services.json"
+		},
+		"web": {
+			"favicon": "./assets/logo.png"
+		},
+		"plugins": [
+			"@react-native-firebase/app",
+			[
+				"onesignal-expo-plugin",
+				{
+					"mode": "production"
+				}
+			],
+			[
+				"expo-build-properties",
+				{
+					"ios": {
+						"useFrameworks": "static",
+						"forceStaticLinking": ["RNFBApp"],
+						"deploymentTarget": "15.1",
+						"stripDebugSymbols": true,
+						"enableBitcode": false
+					}
+				}
+			],
+			[
+				"react-native-appsflyer",
+				{
+					"shouldUseStrictMode": false
+				}
+			]
+		],
+		"extra": {
+			"eas": {
+				"projectId": "",
+				"build": {
+					"experimental": {
+						"ios": {
+							"appExtensions": [
+								{
+									"targetName": "OneSignalNotificationServiceExtension",
+									"bundleIdentifier": "com.micrasocouragge.OneSignalNotificationServiceExtension",
+									"entitlements": {
+										"com.apple.security.application-groups": [
+											"group.com.micrasocouragge.onesignal"
+										]
+									}
+								}
+							]
+						}
+					}
+				}
+			}
+		},
+		"runtimeVersion": "1.0.0",
+		"updates": {
+			"requestHeaders": {
+				"expo-channel-name": "microcourage"
+			},
+			"url": ""
+		}
+	}
+}

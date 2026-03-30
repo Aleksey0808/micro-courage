@@ -1,0 +1,29 @@
+{
+	"project_info": {
+		"project_number": "103100032636",
+		"project_id": "parallel-5b96b",
+		"storage_bucket": "parallel-5b96b.firebasestorage.app"
+	},
+	"client": [
+		{
+			"client_info": {
+				"mobilesdk_app_id": "1:103100032636:android:a48a6403d184d4d34ecbf9",
+				"android_client_info": {
+					"package_name": "com.micrasocouragge"
+				}
+			},
+			"oauth_client": [],
+			"api_key": [
+				{
+					"current_key": "AIzaSyBwgpcV_6GqgrEODxNSmPDPMELyT0O8dLM"
+				}
+			],
+			"services": {
+				"appinvite_service": {
+					"other_platform_oauth_client": []
+				}
+			}
+		}
+	],
+	"configuration_version": "1"
+}
